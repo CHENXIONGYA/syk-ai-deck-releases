@@ -8,6 +8,7 @@
 - **最新版本下载**：https://github.com/CHENXIONGYA/syk-ai-deck-releases/releases/latest
 - **软件自动更新源 API**：`https://api.github.com/repos/CHENXIONGYA/syk-ai-deck-releases/releases/latest`
 - **Wi-Fi 配网与小智 AI 使用指南**：[查看图文教程（Wi-Fi 配网 / Wi-Fi 状态按键 / 小智 AI）](docs/WIFI_XIAOZHI_GUIDE.md)
+- **Stream Deck 插件加载指南**：[查看图文教程（复制插件到 Plugins 目录）](docs/PLUGINS_GUIDE.md)
 
 ---
 
@@ -75,7 +76,7 @@
   sudo apt-get install -f   # 如缺少依赖时自动补齐
   ```
 - **Stream Deck 插件使用**：
-  - 在软件 **偏好设置 → 插件** 中直接导入 `.streamDeckPlugin` 安装包，或将 `.sdPlugin` 目录放入用户数据目录的 `Plugins` 文件夹后点击「重新扫描」即可使用。
+  - 打开 **偏好设置 → 通用 → 数据目录 → 打开目录**，将 `.sdPlugin` 插件文件夹复制到 `Plugins` 目录后**完全重启软件**即可加载。详见 [Stream Deck 插件加载指南](docs/PLUGINS_GUIDE.md)。
 - **启用软件自动更新**：打开 **偏好设置 → 通用**，在「软件更新源 URL」填入：
   ```
   https://api.github.com/repos/CHENXIONGYA/syk-ai-deck-releases/releases/latest
