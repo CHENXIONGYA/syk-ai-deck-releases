@@ -1,3 +1,5 @@
+**简体中文** | [English](WIFI_XIAOZHI_GUIDE.en.md) | [返回首页](../README.md)
+
 # SYK AI Deck Wi-Fi 配网、「Wi-Fi 状态」按键与小智 AI 使用指南
 
 本指南介绍如何为 **SYK AI Deck（MK10 / MK20 / SK18）** 配置 Wi-Fi 无线网络、通过局域网无线连接上位机、在按键上添加 **「Wi-Fi 状态」Action**，以及如何绑定、控制和配置内置的 **小智 AI** 语音助手。
