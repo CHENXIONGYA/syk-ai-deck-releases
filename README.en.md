@@ -8,6 +8,7 @@ This repository hosts official **SYK AI Deck** desktop installers, T113 Tina Lin
 - **Latest Releases**: https://github.com/CHENXIONGYA/syk-ai-deck-releases/releases/latest
 - **App Auto-Update API URL**: `https://api.github.com/repos/CHENXIONGYA/syk-ai-deck-releases/releases/latest`
 - **Wi-Fi Setup & XiaoZhi AI Guide**: [View Illustrated Guide (Wi-Fi Setup / Wi-Fi Status Key / XiaoZhi AI)](docs/WIFI_XIAOZHI_GUIDE.en.md)
+- **Stream Deck Plugin Guide**: [View Illustrated Guide (Copy Plugins to Plugins Folder)](docs/PLUGINS_GUIDE.en.md)
 
 ---
 
@@ -75,7 +76,7 @@ This repository hosts official **SYK AI Deck** desktop installers, T113 Tina Lin
   sudo apt-get install -f   # install missing dependencies if needed
   ```
 - **Stream Deck Plugins**:
-  - Open **Preferences → Plugins** to import `.streamDeckPlugin` packages directly, or copy `.sdPlugin` folders into your user data `Plugins` directory and click **Rescan**.
+  - Open **Preferences → General → Data Directory → Open Folder**, copy `.sdPlugin` folders into `Plugins`, then **fully restart** the app. See the [Stream Deck Plugin Guide](docs/PLUGINS_GUIDE.en.md).
 - **Auto-Update**: Open **Preferences → General** and enter this **Update URL**:
   ```
   https://api.github.com/repos/CHENXIONGYA/syk-ai-deck-releases/releases/latest
