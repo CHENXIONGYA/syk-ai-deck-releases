@@ -1,9 +1,44 @@
 # SYK AI Deck 官方发行版（Releases）
 
-本仓库仅用于发布 **SYK AI Deck** 官方桌面端安装包、T113 Tina Linux 系统镜像与 QMK 协处理器固件。
+本仓库用于发布 **SYK AI Deck** 官方桌面端安装包、T113 Tina Linux 系统镜像与 QMK 协处理器固件。
 
+- **官方购买链接**：[SYK 淘宝官方店铺](https://shop379444643.taobao.com/category.htm?spm=a21n57.shop_search.0.0.23b775b7kqXF2y)
 - **最新版本下载**：https://github.com/CHENXIONGYA/syk-ai-deck-releases/releases/latest
 - **软件自动更新源 API**：`https://api.github.com/repos/CHENXIONGYA/syk-ai-deck-releases/releases/latest`
+
+---
+
+## 核心特性与设备能力
+
+### 支持的硬件型号
+| 型号 | 屏幕与交互配置 | 特色 |
+| --- | --- | --- |
+| **SYK MK10** | 5×2 可视按键屏 + 右侧 240×296 展示副屏 | 副屏支持拖放插件、图片、GIF 与 MP4 硬件解码视频 |
+| **SYK MK20** | 5×4 可视按键屏 + 顶部 428×142 宽屏信息条 + 2 个按压旋钮 | 支持旋钮调节与「旋钮堆栈」按压切换多动作 |
+| **SYK SK18** | 6×3 大尺寸 158×158 可视按键屏（720×1280 MIPI 高清屏） | 高清大图标显示与流畅动效 |
+
+### 主要功能亮点
+- **全平台桌面端支持**：原生支持 **Windows / macOS / Linux**，免驱 USB 即插即用。
+- **Wi-Fi 无线连接 & 一机控多电脑（Wireless KVM）**：支持局域网自动发现与 Wi-Fi 无线直连（插入 USB 时自动优先切换）；内置「切换主机」功能，可一键在多台电脑间无缝切换控制权与页面，支持配对码局域网安全保护。
+- **兼容 Stream Deck 插件生态**：原生支持主流 **Stream Deck 第三方插件（`.streamDeckPlugin` / `.sdPlugin`）**，兼容按键、旋钮、信息条及属性配置面板（Property Inspector），支持一键导入与重新扫描。
+- **硬件离线固化模式**：可将按键图标、副屏画面与 QMK 快捷键/宏一键写入设备硬件；在未运行桌面软件，或接入无宿主设备（如 Linux 服务器、平板、游戏机等）时，仍可作为独立可视化宏键盘与桌面看板使用。
+- **内置硬件音频与小智 AI 语音助手**：板载扬声器与麦克风，支持音效板/硬件播音录音、USB 音频桥接，以及内置 **小智 AI** 语音对话与状态联动。
+- **内置 Web 控制台**：使用电脑或手机浏览器直接访问设备，即可完成 Wi-Fi 配网、背光与音量调节、屏幕实时预览、推送图片/短视频/文字、查看系统温控与负载、切换 USB 工作模式及管理小智 AI。
+- **硬件视频解码与休眠屏保**：内置全志 VPU 硬件解码，支持流畅播放 MP4 视频/动图与自定义休眠屏保。
+- **丰富内置动作与便捷体验**：涵盖热键、文本、键鼠宏录制、应用/网址、多媒体、时钟、倒计时、窗口/屏幕捕获、智能随应用切换场景（Profile）、多项操作/文件夹/翻页、悬浮虚拟键盘，以及配置导入导出与整机备份迁移。
+
+---
+
+## 界面预览
+
+### 桌面端主界面（按键、信息条、旋钮与动作编排）
+![SYK AI Deck 桌面端主界面](assets/app-main.png)
+
+### 偏好设置与设备管理
+![SYK AI Deck 偏好设置与设备管理](assets/app-settings.png)
+
+### 板端 Web 控制台（浏览器直连管理与实时预览）
+![SYK AI Deck 板端 Web 控制台](assets/web-console.png)
 
 ---
 
@@ -14,19 +49,19 @@
 | 桌面端 (Windows) | `SYK-AI-Deck-Setup-6.9.0-x64.exe` | Windows 10/11 (x64) 安装包 |
 | 桌面端 (macOS) | `SYK-AI-Deck-6.9.0-macOS.dmg` | macOS 安装镜像（已签名） |
 | 桌面端 (Linux) | `syk-ai-deck_6.9.0_amd64.deb` | Ubuntu / Debian (amd64) 安装包，含 udev 规则 |
-| Tina 系统镜像 | `tina_t113-mk10_uart3.img` | **MK10**（5×2 按键 + 副屏）全量刷机镜像 |
-| Tina 系统镜像 | `tina_t113-mk20_uart3.img` | **MK20**（5×4 按键 + 触控条 + 双旋钮）全量刷机镜像 |
-| Tina 系统镜像 | `tina_t113-sk18_uart3.img` | **SK18**（6×3 MIPI 大屏按键）全量刷机镜像 |
-| QMK 固件 | `syk_mk10_default.bin` | **MK10** 协处理器应用固件（起始地址 `0x08002000`） |
-| QMK 固件 | `syk_mk20_default.bin` | **MK20** 协处理器应用固件（起始地址 `0x08002000`） |
-| QMK 固件 | `syk_sk18_default.bin` | **SK18** 协处理器应用固件（起始地址 `0x08002000`） |
+| Tina 系统镜像 | `tina_t113-mk10_uart3.img` | **MK10** 启动卡镜像 |
+| Tina 系统镜像 | `tina_t113-mk20_uart3.img` | **MK20** 启动卡镜像 |
+| Tina 系统镜像 | `tina_t113-sk18_uart3.img` | **SK18** 启动卡镜像 |
+| QMK 固件 | `syk_mk10_default.bin` | **MK10** 协处理器 QMK 固件 |
+| QMK 固件 | `syk_mk20_default.bin` | **MK20** 协处理器 QMK 固件 |
+| QMK 固件 | `syk_sk18_default.bin` | **SK18** 协处理器 QMK 固件 |
 | 校验清单 | `SHA256SUMS.txt` | 以上全部 9 个文件的 SHA-256 校验值 |
 
 > **警告**：请务必确认设备型号（`MK10` / `MK20` / `SK18`），切勿跨板型混刷 Tina 镜像或 QMK 固件！
 
 ---
 
-## 1. 桌面端安装与自动更新
+## 1. 桌面端安装、Stream Deck 插件与自动更新
 
 - **Windows**：双击运行 `SYK-AI-Deck-Setup-6.9.0-x64.exe` 按向导安装。
 - **macOS**：打开 `SYK-AI-Deck-6.9.0-macOS.dmg`，将 `SykAiDeck.app` 拖入「应用程序」文件夹。
@@ -35,6 +70,8 @@
   sudo dpkg -i syk-ai-deck_6.9.0_amd64.deb
   sudo apt-get install -f   # 如缺少依赖时自动补齐
   ```
+- **Stream Deck 插件使用**：
+  - 在软件 **偏好设置 → 插件** 中直接导入 `.streamDeckPlugin` 安装包，或将 `.sdPlugin` 目录放入用户数据目录的 `Plugins` 文件夹后点击「重新扫描」即可使用。
 - **启用软件自动更新**：打开 **偏好设置 → 通用**，在「软件更新源 URL」填入：
   ```
   https://api.github.com/repos/CHENXIONGYA/syk-ai-deck-releases/releases/latest
@@ -44,91 +81,37 @@
 
 ## 2. 如何刷写 T113 Tina Linux 系统镜像（`.img`）
 
-> 刷写 `.img` 会覆盖板端系统与用户数据，请先备份重要配置（如 Wi-Fi、离线图片）。刷写过程中**切勿拔线或断电**。
+> 制作启动卡会清空 TF/SD 卡原有数据，请提前备份卡内资料。烧卡过程中**切勿拔卡或中断**。
 
 ### 准备工具
-- **Windows**：全志官方 **PhoenixSuit**（及附带的 Allwinner USB FEL 驱动）
-- **Linux**：全志官方 **LiveSuit**
+- **Windows**：全志官方 **PhoenixCard**（启动卡制作工具）
+- 一张 **MicroSD (TF) 卡**（建议 4 GB 及以上）与读卡器
 - 对应板型的镜像文件：`tina_t113-mk10_uart3.img` / `tina_t113-mk20_uart3.img` / `tina_t113-sk18_uart3.img`
 
-### 进入 FEL 刷机模式（二选一）
-1. **硬件按键方式（救砖通用）**：
-   - 设备断电并拔掉 USB 线。
-   - 按住板载 **FEL** 按键（或短接 FEL 焊盘），再插入 USB 数据线连接电脑。
-   - 电脑/PhoenixSuit 识别到 FEL 设备后松开按键。
-2. **软件命令方式（系统可启动时）**：
-   - 通过 ADB、串口或 Web 控制台（Web Shell）执行：
-     ```sh
-     reboot efex
-     ```
-
-### 刷写步骤（以 PhoenixSuit 为例）
-1. 打开 **PhoenixSuit**，切换到 **一键刷机（Firmware）**。
-2. 选择对应型号的 `tina_t113-<board>_uart3.img`。
-3. 让设备以上述方式进入 **FEL 模式** 并连接电脑。
-4. 弹窗询问是否格式化/全盘擦除升级时，选择 **是（Yes）**。
-5. 等待进度条到达 **100%** 并提示烧写成功，设备会自动重启完成首次初始化。
+### 制作启动卡步骤
+1. 将 TF 卡通过读卡器插入电脑，打开 **PhoenixCard**。
+2. 点击 **选择镜像（Image）**，选择与设备型号对应的 `tina_t113-<board>_uart3.img`。
+3. 烧录模式选择 **启动卡（Startup）**，确认目标盘符正确后点击 **烧卡（Burn）**，等待烧写完成并安全弹出 TF 卡。
+4. 将制作好的 TF 启动卡插入设备卡槽，上电即可从 SD 卡直接启动新系统（**正常使用时请保持 TF 卡插在设备内**）。
 
 ---
 
 ## 3. 如何更新 QMK 协处理器固件（`syk_<board>_default.bin`）
 
-> `syk_<board>_default.bin` 是链接在 **`0x08002000`** 的 QMK 应用固件（内嵌 32 字节 `SYKMCUID` 防刷错标识），需保留芯片 **`0x08000000`** 处的 8 KB 双模 Bootloader。更新过程中**切勿断电**。
+> 请使用 **QMK Toolbox** 进行更新，并务必选择与设备一致的型号（`mk10` / `mk20` / `sk18`）。刷写过程中**切勿拔线或断电**。
 
-### 方式一（推荐）：T113 板端免拆机更新（UART1）
-适合日常升级，无需拆机或接调试器，支持自动校验型号与断电续刷。
-
-1. 将对应板型的固件推送到设备 `/tmp/` 目录（以下以 `mk20` 为例，按需替换为 `mk10` / `sk18`）：
-   ```bash
-   # 通过 ADB
-   adb push syk_mk20_default.bin /tmp/
-
-   # 或通过 Wi-Fi / USB 网卡 SCP（替换为实际设备 IP）
-   scp syk_mk20_default.bin root@<设备IP>:/tmp/
-   ```
-2. 登录板端（ADB Shell / SSH / Web Shell），可选先探测当前 MCU 状态：
-   ```sh
-   /bin/syk_mcu_flasher --probe
-   ```
-3. 执行刷写：
-   ```sh
-   /bin/syk_mcu_flasher /tmp/syk_mk20_default.bin
-   ```
-   工具会自动暂停 `syk_deck_bridge` 释放串口、校验 `SYKMCUID` 板型与 CRC32、刷写并重启 MCU，最后自动恢复服务。若升级中途意外断电，下次开机时 `/bin/syk_boot.sh` 会自动调用 `/bin/syk_mcu_flasher --resume` 续刷恢复。
-
-### 方式二：USB DFU（`dfu-util` / QMK Toolbox）
-当 MCU 已进入 8 KB Bootloader 的 DFU 模式（USB ID `1EAF:0003`）时：
-
-- **命令行（`dfu-util`）**：
-  ```bash
-  dfu-util -d 1EAF:0003 -a 2 -R -D syk_mk20_default.bin
-  ```
-- **图形界面（QMK Toolbox）**：选择对应的 `syk_<board>_default.bin`，MCU 选择 `STM32F103`，点击 **Flash**。
-
-### 方式三：SWD 调试器烧录（ST-Link / CMSIS-DAP + OpenOCD，救砖用）
-连接到板载 SWD 排针（MK10 / MK20 为 `P1`，SK18 为 `P3`：`GND`、`SWCLK/PA14`、`SWDIO/PA13`）：
-
-```bash
-# 注意：起始地址必须是 0x08002000（切勿写成 0x08000000，以免覆盖 Bootloader）
-openocd -f interface/stlink.cfg -f target/stm32f1x.cfg \
-  -c "program syk_mk20_default.bin 0x08002000 verify reset exit"
-```
+### 升级步骤（QMK Toolbox）
+1. 下载并安装 **QMK Toolbox**（Windows / macOS）；Windows 首次使用请在顶部菜单点击 **Tools → Install Drivers** 安装驱动。
+2. 打开 QMK Toolbox，点击 **Open** 选择对应板型的 `syk_<board>_default.bin`。
+3. 让设备进入 Bootloader 模式：**按住左上角第 1 个按键**不放，再将设备 USB 插入电脑（或在已识别状态下触发 Bootloader），等待日志框显示 `STM32duino device connected (1EAF:0003)` 后松开按键。
+4. 点击 **Flash** 开始刷写，等待日志提示刷写完成且设备自动重启即可。
 
 ---
 
 ## 4. SHA-256 文件完整性校验
 
-下载后可对比 `SHA256SUMS.txt` 校验文件未被损坏：
+下载后可对比 `SHA256SUMS.txt` 校验文件完整性：
 
-- **Linux**：
-  ```bash
-  sha256sum -c SHA256SUMS.txt
-  ```
-- **macOS**：
-  ```bash
-  shasum -a 256 <文件名>
-  ```
-- **Windows (CMD / PowerShell)**：
-  ```powershell
-  certutil -hashfile <文件名> SHA256
-  ```
+- **Windows (CMD / PowerShell)**：`certutil -hashfile <文件名> SHA256`
+- **macOS**：`shasum -a 256 <文件名>`
+- **Linux**：`sha256sum -c SHA256SUMS.txt`
