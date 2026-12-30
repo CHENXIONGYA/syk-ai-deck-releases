@@ -22,7 +22,7 @@ You can configure Wi-Fi via the **Desktop App**. Once connected, credentials are
    - Click **Connect** and wait for **"Wi-Fi connected and saved."** The top status line will display the connected SSID and assigned **IP address**.
 4. Use **Refresh** anytime to re-check status, or **Disconnect** to leave the current network.
 
-![Desktop App Wi-Fi Setup Dialog](../assets/wifi-setup-dialog.png)
+![Desktop App Wi-Fi Setup Dialog](../assets/wifi-setup-dialog-en.png)
 
 ---
 
@@ -50,12 +50,12 @@ Place a **Wi-Fi Status** key on your deck to glance at the current SSID and LAN 
 2. Drag **Wi-Fi Status** onto any empty key slot.
 3. It works automatically with **no configuration required** (physical hardware only; virtual devices do not have a Wi-Fi adapter).
 
-![Adding Wi-Fi Status Action in Main Window](../assets/wifi-action-main.png)
+![Adding Wi-Fi Status Action in Main Window](../assets/wifi-action-main-en.png)
 
 ### Key States
 A colored dot sits at the top of the key above two live text lines:
 
-![Four States of Wi-Fi Status Key](../assets/wifi-status-states.png)
+![Four States of Wi-Fi Status Key](../assets/wifi-status-states-en.png)
 
 | Dot | Line 1 | Line 2 | Meaning |
 | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ The device includes a lightweight **XiaoZhi AI** voice client using the onboard 
 ### 4.3 Built-in XiaoZhi AI Actions
 Expand **Stream Deck** in the right sidebar to drag any of these 4 actions onto keys:
 
-![XiaoZhi AI Action Keys](../assets/xiaozhi-keys.png)
+![XiaoZhi AI Action Keys](../assets/xiaozhi-keys-en.png)
 
 | Action | Description & Interaction |
 | --- | --- |
