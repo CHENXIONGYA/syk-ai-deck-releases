@@ -5,6 +5,7 @@
 - **官方购买链接**：[SYK 淘宝官方店铺](https://shop379444643.taobao.com/category.htm?spm=a21n57.shop_search.0.0.23b775b7kqXF2y)
 - **最新版本下载**：https://github.com/CHENXIONGYA/syk-ai-deck-releases/releases/latest
 - **软件自动更新源 API**：`https://api.github.com/repos/CHENXIONGYA/syk-ai-deck-releases/releases/latest`
+- **Wi-Fi 配网与小智 AI 使用指南**：[查看图文教程（Wi-Fi 配网 / Wi-Fi 状态按键 / 小智 AI）](docs/WIFI_XIAOZHI_GUIDE.md)
 
 ---
 
