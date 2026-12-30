@@ -55,7 +55,8 @@
 | QMK 固件 | `syk_mk10_default.bin` | **MK10** 协处理器 QMK 固件 |
 | QMK 固件 | `syk_mk20_default.bin` | **MK20** 协处理器 QMK 固件 |
 | QMK 固件 | `syk_sk18_default.bin` | **SK18** 协处理器 QMK 固件 |
-| 校验清单 | `SHA256SUMS.txt` | 以上全部 9 个文件的 SHA-256 校验值 |
+| 烧录工具 (Windows) | `PhoenixCard.v4.2.4.by.CGR.rar` | 全志 PhoenixCard v4.2.4 启动卡制作工具（解压后使用） |
+| 校验清单 | `SHA256SUMS.txt` | 以上全部 10 个文件的 SHA-256 校验值 |
 
 > **警告**：请务必确认设备型号（`MK10` / `MK20` / `SK18`），切勿跨板型混刷 Tina 镜像或 QMK 固件！
 
@@ -84,7 +85,7 @@
 > 制作启动卡会清空 TF/SD 卡原有数据，请提前备份卡内资料。烧卡过程中**切勿拔卡或中断**。
 
 ### 准备工具
-- **Windows**：全志官方 **PhoenixCard**（启动卡制作工具）
+- **Windows**：全志官方 **PhoenixCard**（[点击下载 PhoenixCard v4.2.4](https://github.com/CHENXIONGYA/syk-ai-deck-releases/raw/main/tools/PhoenixCard.v4.2.4.by.CGR.rar)，也可在 Release 附件中下载 `PhoenixCard.v4.2.4.by.CGR.rar`，解压后运行）
 - 一张 **MicroSD (TF) 卡**（建议 4 GB 及以上）与读卡器
 - 对应板型的镜像文件：`tina_t113-mk10_uart3.img` / `tina_t113-mk20_uart3.img` / `tina_t113-sk18_uart3.img`
 
@@ -101,7 +102,7 @@
 > 请使用 **QMK Toolbox** 进行更新，并务必选择与设备一致的型号（`mk10` / `mk20` / `sk18`）。刷写过程中**切勿拔线或断电**。
 
 ### 升级步骤（QMK Toolbox）
-1. 下载并安装 **QMK Toolbox**（Windows / macOS）；Windows 首次使用请在顶部菜单点击 **Tools → Install Drivers** 安装驱动。
+1. 下载并安装 **[QMK Toolbox](https://qmk.fm/toolbox)**（`https://qmk.fm/toolbox`，支持 Windows / macOS）；Windows 首次使用请在顶部菜单点击 **Tools → Install Drivers** 安装驱动。
 2. 打开 QMK Toolbox，点击 **Open** 选择对应板型的 `syk_<board>_default.bin`。
 3. 让设备进入 Bootloader 模式：**按住左上角第 1 个按键**不放，再将设备 USB 插入电脑（或在已识别状态下触发 Bootloader），等待日志框显示 `STM32duino device connected (1EAF:0003)` 后松开按键。
 4. 点击 **Flash** 开始刷写，等待日志提示刷写完成且设备自动重启即可。
