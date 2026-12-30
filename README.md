@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md)
+
 # SYK AI Deck 官方发行版（Releases）
 
 本仓库用于发布 **SYK AI Deck** 官方桌面端安装包、T113 Tina Linux 系统镜像与 QMK 协处理器固件。
