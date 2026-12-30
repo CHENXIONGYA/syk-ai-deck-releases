@@ -36,10 +36,10 @@ This repository hosts official **SYK AI Deck** desktop installers, T113 Tina Lin
 ## Interface Previews
 
 ### Desktop Main Window (Keys, Touch Strip, Dials & Actions)
-![SYK AI Deck Desktop Main Window](assets/app-main.png)
+![SYK AI Deck Desktop Main Window](assets/app-main-en.png)
 
 ### Preferences & Device Management
-![SYK AI Deck Preferences and Devices](assets/app-settings.png)
+![SYK AI Deck Preferences and Devices](assets/app-settings-en.png)
 
 ### Board Web Console (Browser Management & Live Preview)
 ![SYK AI Deck Web Console](assets/web-console.png)
