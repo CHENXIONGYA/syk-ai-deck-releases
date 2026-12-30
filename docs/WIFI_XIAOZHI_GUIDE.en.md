@@ -10,9 +10,9 @@ This guide explains how to connect your **SYK AI Deck (MK10 / MK20 / SK18)** to 
 
 ## 1. Device Wi-Fi Setup
 
-You can configure Wi-Fi via the **Desktop App** or the **Board Web Console**. Once connected, credentials are saved automatically and the device **auto-reconnects on every boot**.
+You can configure Wi-Fi via the **Desktop App**. Once connected, credentials are saved automatically and the device **auto-reconnects on every boot**.
 
-### Method 1: Desktop App (Recommended)
+### Setup via Desktop App
 1. Connect your device over USB and launch **SYK AI Deck**.
 2. Click the settings icon (top-right) and go to **Preferences → Devices**. Select your physical hardware in the connected devices list.
 3. Click **Wi-Fi Setup...** to open the provisioning dialog (it queries current status automatically):
@@ -23,13 +23,6 @@ You can configure Wi-Fi via the **Desktop App** or the **Board Web Console**. On
 4. Use **Refresh** anytime to re-check status, or **Disconnect** to leave the current network.
 
 ![Desktop App Wi-Fi Setup Dialog](../assets/wifi-setup-dialog.png)
-
-### Method 2: Board Web Console
-1. When connected via a USB networking (RNDIS) mode, open `http://192.168.7.2` in your browser (or `http://<Device-IP>` / `:8080` if already on your LAN).
-2. Switch to the **Wi-Fi** tab under the device management card.
-3. Click **Scan Wi-Fi** to choose a network (or type the SSID), enter the password, and click **Connect Wi-Fi**. You can also **Refresh** or **Disconnect** here.
-
-![Board Web Console Wi-Fi Tab](../assets/web-wifi.png)
 
 ---
 
@@ -86,10 +79,10 @@ The device includes a lightweight **XiaoZhi AI** voice client using the onboard 
 
 ### 4.1 Prerequisites
 - Device connected to a **2.4 GHz Wi-Fi network with internet access** (Section 1).
-- Onboard speaker and mic working (adjust **Volume** and click the test tone button in the Web Console to verify).
+- Onboard speaker and mic working (adjust **Volume** under **Preferences → Devices** in the desktop app to verify).
 
 ### 4.2 First-Time Activation & Binding
-1. Drag both **Xiaozhi AI** and **Xiaozhi Info** from the **Stream Deck** category onto keys (or click **Check Activation** in the Web Console **XiaoZhi AI** tab).
+1. Drag both **Xiaozhi AI** and **Xiaozhi Info** from the **Stream Deck** category onto keys.
 2. Unbound devices display a **6-digit activation code** (`Xiaozhi Info` shows it in large text with `xiaozhi.me`).
 3. Open **`https://xiaozhi.me`** in your browser, sign in, add a device, and enter the 6-digit code.
 4. Once bound, the WebSocket status turns connected and voice chat is ready.
@@ -106,19 +99,6 @@ Expand **Stream Deck** in the right sidebar to drag any of these 4 actions onto 
 | **Xiaozhi Mode** | Cycles through talk modes on each press:<br>• **Manual (`manual`)**: press to start, press again to stop<br>• **Auto VAD (`auto`)**: detects end-of-speech automatically<br>• **Push-to-Talk (`ptt`)**: hold while speaking, release to send |
 | **Xiaozhi Emotion** | Pick a local folder of images (`png` / `jpg` / `jpeg` / `webp` / `bmp` / `gif` / `svg`). Icons switch dynamically by matching filenames in priority order: **`emotion → state → idle / neutral / default`** (e.g., `happy.png`, `thinking.gif`). |
 
-### 4.4 Web Console Remote Control & Custom Server
-Open the Board Web Console (`http://<Device-IP>` or `http://192.168.7.2` via USB) and select the **XiaoZhi AI** tab to:
-
-- **Control Remotely**: Start, stop, interrupt, switch talk mode, check activation, and view process status, WS state, device ID, and latest transcript.
-- **Configure Server & Mode**:
-  - **OTA / Activation URL (`ota_url`)**: Defaults to `https://api.tenclass.net/xiaozhi/ota/` (replace if using a self-hosted backend).
-  - **Custom WebSocket URL (`ws_url`)**: Optional; leave blank to auto-resolve from `ota_url`.
-  - **Listen Mode (`listen_mode`)**: `manual` / `auto` / `ptt`.
-  - **Token**: Optional; leave blank to keep the existing token unchanged.
-  - Click **Save & Restart XiaoZhi** to apply immediately.
-
-![Board Web Console XiaoZhi AI Tab](../assets/web-xiaozhi.png)
-
 ---
 
 ## 5. Troubleshooting FAQ
@@ -131,6 +111,6 @@ Open the Board Web Console (`http://<Device-IP>` or `http://192.168.7.2` via USB
   - **Windows**: Allow **SYK AI Deck** through Windows Firewall for Private networks.
   - Verify you entered the correct **6-digit PIN** (or enable **Trust This Host** over USB).
 - **Wi-Fi Status key stays on `Wi-Fi ...`**: Make sure a **physical device** (not a virtual device) is selected; press the key to force an immediate refresh.
-- **XiaoZhi AI shows `Error` or WS disconnected**: Confirm internet access over Wi-Fi and valid system time, check `ota_url` reachability in the Web Console, and click **Check Activation**.
-- **No audio or voice not picked up**: Raise **Volume** in the Web Console and test the speaker tone. Speak closer to the onboard mic and verify the active talk mode (`manual` or `auto` recommended first).
+- **XiaoZhi AI shows `Error` or WS disconnected**: Confirm internet access over Wi-Fi and valid system time, then press the **Xiaozhi Info** key to retry activation check.
+- **No audio or voice not picked up**: Raise **Volume** under **Preferences → Devices** in the desktop app. Speak closer to the onboard mic and verify the active talk mode (`manual` or `auto` recommended first).
 - **XiaoZhi Emotion shows `No Icon`**: Ensure the selected folder contains image files matching emotion/state names (include at least `idle.png` or `default.png` as a fallback).
