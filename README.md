@@ -90,14 +90,30 @@
 
 ### 准备工具
 - **Windows**：全志官方 **PhoenixCard**（[点击下载 PhoenixCard v4.2.4](https://github.com/CHENXIONGYA/syk-ai-deck-releases/raw/main/tools/PhoenixCard.v4.2.4.by.CGR.rar)，也可在 Release 附件中下载 `PhoenixCard.v4.2.4.by.CGR.rar`，解压后运行）
-- 一张 **MicroSD (TF) 卡**（建议 4 GB 及以上）与读卡器
+- **Linux**：[`flash_sd.py`](https://github.com/CHENXIONGYA/syk-ai-deck-releases/raw/main/tools/flash_sd.py)（纯 Python 3 启动卡烧录脚本，无需第三方依赖；自动校验目标为整盘、容量 `> 2 GB` 且 `< 34 GB`，并禁止写入系统盘）
+- 一张 **MicroSD (TF) 卡**（建议 4 GB ~ 32 GB）与读卡器
 - 对应板型的镜像文件：`tina_t113-mk10_uart3.img` / `tina_t113-mk20_uart3.img` / `tina_t113-sk18_uart3.img`
 
+> **Windows 无法识别内存卡 / 恢复普通 U 盘说明**：TF 卡刷写 Tina Linux 启动卡镜像后，由于采用全志启动分区布局，在 Windows 平台上插读卡器可能会出现不显示盘符或无法识别 U 盘的情况。若需重新识别或恢复为普通存储卡使用，请使用 **DiskGenius** 选中该内存卡，删除原有分区并重新分区格式化即可。
+
 ### 制作启动卡步骤
+
+#### 方式一：Windows（PhoenixCard）
 1. 将 TF 卡通过读卡器插入电脑，打开 **PhoenixCard**。
 2. 点击 **选择镜像（Image）**，选择与设备型号对应的 `tina_t113-<board>_uart3.img`。
 3. 烧录模式选择 **启动卡（Startup）**，确认目标盘符正确后点击 **烧卡（Burn）**，等待烧写完成并安全弹出 TF 卡。
 4. 将制作好的 TF 启动卡插入设备卡槽，上电即可从 SD 卡直接启动新系统（**正常使用时请保持 TF 卡插在设备内**）。
+
+#### 方式二：Linux（`flash_sd.py`）
+1. 插入 TF 卡后先确认整盘设备路径（如 `/dev/sdb`，切勿填分区 `/dev/sdb1`）：
+   ```bash
+   lsblk
+   ```
+2. 执行烧录脚本（会自动提示确认并调用 `sudo`）：
+   ```bash
+   python3 flash_sd.py tina_t113-<board>_uart3.img /dev/sdX
+   ```
+3. 写入完成后安全弹出 TF 卡，插入设备卡槽并上电启动（**正常使用时请保持 TF 卡插在设备内**）。
 
 ---
 

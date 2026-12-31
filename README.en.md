@@ -90,14 +90,30 @@ This repository hosts official **SYK AI Deck** desktop installers, T113 Tina Lin
 
 ### What You Need
 - **Windows**: Allwinner **PhoenixCard** ([Download PhoenixCard v4.2.4](https://github.com/CHENXIONGYA/syk-ai-deck-releases/raw/main/tools/PhoenixCard.v4.2.4.by.CGR.rar), also attached as `PhoenixCard.v4.2.4.by.CGR.rar` in Releases; extract before running)
-- A **MicroSD (TF) card** (4 GB or larger recommended) and card reader
+- **Linux**: [`flash_sd.py`](https://github.com/CHENXIONGYA/syk-ai-deck-releases/raw/main/tools/flash_sd.py) (pure Python 3 startup card flashing script with zero external dependencies; enforces whole-disk target, `> 2 GB` and `< 34 GB` capacity, and OS root disk protection)
+- A **MicroSD (TF) card** (4 GB – 32 GB recommended) and card reader
 - The matching image: `tina_t113-mk10_uart3.img` / `tina_t113-mk20_uart3.img` / `tina_t113-sk18_uart3.img`
 
+> **Windows Card Reader Not Recognized / Restore Normal USB Storage**: After flashing a Tina Linux startup image, Windows may fail to mount a drive letter or recognize the TF card in a card reader due to the Allwinner boot partition layout. To make it recognizable again or restore it as a regular memory card, open **DiskGenius**, select the memory card, delete the existing partitions, and repartition/format it.
+
 ### Steps to Create a Startup Card
+
+#### Option 1: Windows (PhoenixCard)
 1. Insert the TF card into your PC and launch **PhoenixCard**.
 2. Click **Image** and select the `tina_t113-<board>_uart3.img` matching your model.
 3. Choose **Startup** card mode, double-check the target drive letter, and click **Burn**. Wait until burning completes and safely eject the TF card.
 4. Insert the startup TF card into your device and power it on. The device boots directly from the SD card (**keep the TF card inserted during normal use**).
+
+#### Option 2: Linux (`flash_sd.py`)
+1. Insert the TF card and identify its whole-disk device path (e.g. `/dev/sdb`, NOT a partition like `/dev/sdb1`):
+   ```bash
+   lsblk
+   ```
+2. Run the flashing script (prompts for confirmation and invokes `sudo` automatically):
+   ```bash
+   python3 flash_sd.py tina_t113-<board>_uart3.img /dev/sdX
+   ```
+3. Safely eject the TF card, insert it into your device, and power on (**keep the TF card inserted during normal use**).
 
 ---
 
